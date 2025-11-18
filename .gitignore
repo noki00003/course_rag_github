@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Databases and caches
+chroma_db/
+extracted_texts/
+chromadb_texts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Course materials and outputs
+course_materials/
+pdfs/
+mcp_images/
+
+# IDE
+.idea/
+.vscode/

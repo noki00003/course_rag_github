@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "course-rag": {
+      "type": "stdio",
+      "command": "/home/noah/code/uni/course_rag/start_mcp_server.sh",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,7 @@
+google-genai
+google-adk
+pymupdf
+chromadb
+python-dotenv
+Pillow
+fastmcp
