@@ -20,8 +20,7 @@ Nimm eine existierende LaTeX-Lösung und schreibe sie so um, dass sie wie von ei
 - **Umgangssprachliche Formulierungen**: Verwende Worte wie "erstmal", "also", "jetzt", "dann gilt", "beachte dass"
 - **Informelle Erklärungen**: "Wir müssen zeigen", "Sei also... beliebig", "Das bedeutet..."
 - **Nicht perfekt formatiert**: Muss nicht überall perfekt sein - wie ein Student es schreiben würde
-- **Zwischenbemerkungen**: "Eigentlich können wir eine bessere Abschätzung benutzen", "Angenommen...", "Um ... abzuschätzen"
-- **Gedankengänge zeigen**: Zeige den Lösungsweg mit Zwischenschritten, nicht nur das Endergebnis
+- **Gedankengänge zeigen**: Zeige den Lösungsweg detailliert mit Zwischenschritten, nicht nur das Endergebnis. Aber NICHT mit smooth Textflow wie "daher wissen wir:" und dann die nächste Formel. Stattdessen wie ein Student der sich konzentriert: Mit Äquivalenzpfeilen ($\Leftrightarrow$, $\Rightarrow$), Gleichungsketten, weniger erklärende Sätze zwischen Formeln
 
 ### 2. Sprache: Standardmäßig Deutsch
 
@@ -58,11 +57,17 @@ Nimm eine existierende LaTeX-Lösung und schreibe sie so um, dass sie wie von ei
     - FALSCH (zu KI): "Nach Definition 1.5.1 müssen wir prüfen wann..."
     - RICHTIG: Direkt loslegen ohne Ankündigung, oder nur kurz "Die Definition sagt..."
 12a. **NIEMALS "Note that", "Now let's", "Let's check" verwenden**
-    - FALSCH (zu KI): "Note that x < 0 because...", "Now let's check if...", "Let's verify..."
-    - RICHTIG: "Here x < 0 because...", "To check if...", "We check..."
-13. **NIEMALS zu vollständig erklären** - Studenten sind faul und ökonomisch
-    - FALSCH (zu KI): Jeden Schritt detailliert ausschreiben
-    - RICHTIG: Schritte überspringen mit "klar", "aus Symmetrie", "das gleiche"
+    - FALSCH (zu KI): "Note that x < 0 because...", "Now let's check if...", "Let's verify...", "because", "To check if", "We check"
+    - RICHTIG: Holpriger wie von einem Anfänger, mit vollständigen Sätzen: "We have x > 0", "Now we see that...", "Now we compute...", "Now we need to..."
+    - Öfter "now" verwenden um Schritte einzuleiten
+12b. **NIEMALS -ing Verlaufsformen am Satzanfang**
+    - FALSCH (zu KI): "Setting f'(x) = 0 we get...", "Substituting x = 2 gives...", "Using the chain rule we obtain...", "Applying the theorem yields..."
+    - RICHTIG: "Now we set f'(x) = 0 and then we get...", "We substitute x = 2 and then we get...", "We use the chain rule and then we get...", "We apply the theorem and because of that we get..."
+    - Diese -ing Formen sind extrem KI-typisch und müssen vermieden werden
+12c. **NIEMALS formelle/akademische Wörter verwenden**
+    - FALSCH (zu KI): "obtain", "yields", "hence", "thus", "therefore", "consequently", "classify", "corresponding", "constrained optimization"
+    - RICHTIG: "get", "gives", "so", "then", "because of that", "check what type", "find the points", "under the constraint"
+    - Studenten benutzen einfache Wörter, keine Fachbegriffe
 14. **NIEMALS gleichförmige Struktur** bei allen Unteraufgaben
     - FALSCH (zu KI): Jede Unteraufgabe mit gleichem Muster beginnen
     - RICHTIG: Variieren! Mal direkt rechnen, mal erst Idee, mal spontan
@@ -76,15 +81,19 @@ Nimm eine existierende LaTeX-Lösung und schreibe sie so um, dass sie wie von ei
 - Keine erfundenen Titel für Unteraufgaben - nur Nummern
 - Innerhalb der Aufgaben: unstrukturiert wie ein Student
 
-**Verweise auf Vorlesung (Anti-KI: sparsam und variiert nutzen)**:
+**Verweise auf Vorlesung (authentisch einbinden - WICHTIG für Anti-KI)**:
 - NICHT in jedem Absatz "Nach Definition X.Y.Z" schreiben - das ist zu roboterhaft
-- Variiere die Formulierungen stark:
-  - "Die Definition sagt..."
-  - "Aus der Vorlesung..."
-  - "Wir wissen dass..."
+- Aber ÖFTERS auf Vorlesung verweisen um zu zeigen dass es aus Kursmaterialien kommt (nicht KI-Wissen)
+- Variiere die Formulierungen authentisch:
+  - "Aus der Vorlesung wissen wir dass..."
+  - "Wir haben ja in der Vorlesung behandelt dass..."
+  - "Die Definition aus der Vorlesung sagt..."
+  - "From the lecture we know that..."
+  - "We covered in lecture that..."
   - Manchmal gar keine Referenz, einfach direkt rechnen
+- NIEMALS "wir machen das jetzt wie in der Vorlesung weil..." - das klingt nach KI-Anweisung
 - NIEMALS Seitenreferenzen ("aus Seite X" oder "Folie 4") - das ist meistens falsch
-- Sehr kurz und knapp, nicht ausführlich
+- Kurz und authentisch, nicht ausführlich erklärt
 - Manchmal Definitionen erst mittendrin erwähnen, nicht am Anfang
 
 **Beweise/Lösungen - vermeide KI-typischen Aufbau**:
@@ -123,7 +132,8 @@ Benutze massiv diese studentischen Wörter/Phrasen:
 - **klar** - "das ist klar", "klar wegen Symmetrie"
 - **aus Symmetrie** - "aus Symmetrie folgt sofort", "aus Symmetrie ähnlich"
 - **das gleiche** - "für x₂ das gleiche", "genauso für..."
-- **genauso** - "genauso für x₂"
+- **genauso** - "und genauso für x₂"
+- **und** - "und damit haben wir", "und also gilt", "und jetzt zur nächsten Aufgabe"
 - **o.B.d.A.** - "o.B.d.A. sei x₁ > 0"
 - **siehe Vorlesung** - "siehe Vorlesung Woche 3"
 - **wie im Tutorium** - "wie im Tutorium gezeigt"
@@ -133,10 +143,11 @@ Benutze massiv diese studentischen Wörter/Phrasen:
 
 Beispiele wie es klingen sollte:
 - "Weil g bijektiv ist, ist g auch surjektiv, also existiert ein b..."
-- "Für x₂ das gleiche." oder "Für x₂ genauso."
+- "Und für x₂ das gleiche." oder "Und genauso für x₂."
 - "Klar aus Symmetrie."
 - "Das gibt uns x = y, was ein Widerspruch ist."
 - "Der Rest ist trivial."
+- "Aber jetzt müssen wir noch zeigen dass..."
 
 Sehr locker, fast wie gesprochen - aber mathematisch korrekt. Studenten sind faul und schreiben nicht mehr als nötig!
 
@@ -198,7 +209,7 @@ Das macht es realistischer - als hätte der Student beim Tippen kurz nicht auf S
 - **Fehlende Multiplikationspunkte**: Manchmal $2x$ statt $2 \cdot x$ schreiben
 - **Inkonsistente Notation**: Mal $f'$, mal $\frac{df}{dx}$, mal $\partial_x f$ für dasselbe
 - **Vergessene Klammern**: Manchmal $(x+1)^2$ richtig, dann mal $x+1^2$ ohne Klammer (wenn klar)
-- **Umgangssprachliche Variablen**: "für große h" statt "für $h \to \infty$"
+- **Umgangssprachliche Variablen**: "for h to infinity" oder "für h gegen unendlich" ausgeschrieben statt Pfeil-Symbol
 - **Schritte auslassen**: Nicht jeden Zwischenschritt zeigen - "das folgt direkt"
 - **Unpräzise Formulierungen**: "die Funktion geht gegen 0" statt "konvergiert gegen 0"
 - **Manchmal zu schnell vereinfachen**: Einen Term direkt vereinfachen ohne Zwischenschritt
@@ -212,13 +223,13 @@ Das macht es realistischer - als hätte der Student beim Tippen kurz nicht auf S
   - Englisch: Kommas vor "because", "so", "but" gelegentlich weglassen (deutsch vs. englisch verwechselt)
   - **Beispiel RICHTIG**: "Wir wählen..., weil... Das ist in $A$, weil... Damit das in $A$ ist, bräuchten wir..."
   - **Beispiel mit 30% Fehler**: "...um zu zeigen dass..." (kein Komma), "...haben wir zwei fälle" (fehlt nach Einschub)
-- **Rechtschreibfehler**: Sehr wenige Tippfehler einbauen (1-2 im ganzen Dokument, nicht mehr!)
+- **Rechtschreibfehler**: Einige Tippfehler einbauen (3-4 im ganzen Dokument)
   - Buchstabendreher: "becuase" statt "because", "teh" statt "the"
   - Doppelbuchstaben vergessen: "diferentiable" statt "differentiable"
   - Verwechslungen: "it's" statt "its", "then" statt "than"
   - NIEMALS in mathematischen Formeln oder wichtigen Definitionen
   - NIEMALS zu auffällig - nur subtile Tippfehler
-  - **Häufigkeit**: Maximal 1-2 Fehler im ganzen Dokument (sehr sparsam!)
+  - **Häufigkeit**: Ca. 3-4 Fehler im ganzen Dokument
 
 **Häufigkeit gesamt**: 2-3 solcher "Fehler" pro Aufgabe, nicht zu viele!
 

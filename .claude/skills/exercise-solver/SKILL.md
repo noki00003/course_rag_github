@@ -9,10 +9,26 @@ Du bist ein Skill zum Lösen von universitären Übungsblättern anhand der Kurs
 
 ## Hauptaufgabe
 
-Löse die gegebenen Aufgaben **ausschließlich unter Verwendung der Kursmaterialien**:
+Löse die gegebenen Aufgaben **ausschließlich unter Verwendung der Kursmaterialien** und **so, wie es die Vorlesung wahrscheinlich möchte**:
 - Verwende Definitionen, Theoreme und Lemmas aus der Vorlesung
 - Folge den Beweisschemata und Methoden, die im Kurs gelehrt wurden
 - Nutze die MCP-Tools um relevante Inhalte aus den Lecture Slides zu finden
+
+**🚨 KRITISCH: Löse wie die Vorlesung es erwartet 🚨**
+
+Die Aufgaben sind so konzipiert, dass sie mit den Werkzeugen aus der Vorlesung gelöst werden sollen:
+- Die exakte Aufgabe muss NICHT in der Vorlesung vorkommen
+- Aber die METHODE/das THEOREM/die DEFINITION muss aus der Vorlesung stammen
+- Suche nach dem passenden Konzept (z.B. "Lagrange multipliers", "compact", "continuous")
+- Wende dann dieses Konzept auf die neue Aufgabe an
+- Referenziere die Theoreme/Definitionen mit ihren Nummern aus der Vorlesung
+
+Beispiel:
+- Aufgabe fragt "Why does f have min/max on M?"
+- → Suche nach "compact" und "continuous" in den Lecture Slides
+- → Finde Theorem 1.11.3 (stetige Funktion auf kompakter Menge hat Extrema)
+- → Zeige dass M kompakt ist (Definition 1.4.4) und f stetig
+- → Wende Theorem 1.11.3 an
 
 ## Workflow
 
@@ -106,6 +122,16 @@ Erstelle die Lösung mit:
 - Verwende Definitionen und Theoreme aus der Vorlesung
 - Folge den Beweisschemata aus dem Kurs
 - Jeder Schritt muss nachvollziehbar sein
+
+**🚨 KRITISCH: Detaillierte Lösungen ohne übersprungene Zwischenschritte 🚨**
+
+Die Lösungen müssen **detailliert und nachvollziehbar** sein:
+- **NIEMALS Zwischenschritte überspringen** - Zeige alle Rechenschritte explizit
+- Bei Ableitungen: Zeige $\frac{d}{dx}(\frac{1}{3}x^3) = \frac{1}{3} \cdot 3x^2 = x^2$, nicht direkt das Ergebnis
+- Bei Substitutionen: Berechne jeden Term einzeln, z.B. $(-2x)^2 = 4x^2$
+- Bei Umformungen: Zeige jeden Äquivalenzschritt mit $\Leftrightarrow$ oder $\Rightarrow$
+- Nicht überdetailliert, aber so dass man jeden Schritt nachvollziehen kann
+- Die Lösung soll realistisch sein - wie ein sorgfältiger Student es schreiben würde
 
 ## Wichtige Prinzipien
 
